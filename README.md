@@ -2,7 +2,7 @@
 This project was created as part of the Git & GitHub Lab.
 
 ## About
-- Created by: Dana
+- Created by: Shouq
 - Course: IT Course
 - Date: 2026
 
